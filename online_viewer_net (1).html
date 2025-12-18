@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wuzzuf x Speaking Genie: Verified Fluency Program</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        wuzzuf: {
+                            blue: '#0055D9',   /* Wuzzuf Primary Blue */
+                            dark: '#003380',   /* Darker Blue */
+                            green: '#76B729',  /* Wuzzuf Accent Green */
+                            bg: '#F4F7FB',     /* Light BG */
+                        },
+                        genie: {
+                            primary: '#7C3AED', /* Speaking Genie Purple */
+                        }
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 85, 217, 0.1);
+            box-shadow: 0 20px 40px -10px rgba(0, 85, 217, 0.1);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, #0055D9, #76B729);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        section { padding: 5rem 1.5rem; }
+    </style>
+</head>
+<body class="bg-wuzzuf-bg text-gray-800 antialiased">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <!-- Co-Branding Logos -->
+                <div class="flex items-center gap-4">
+                    <img src="https://images.wuzzuf-data.net/files/images/wuzzuf-en-logo.png" alt="Wuzzuf" class="h-8">
+                    <span class="text-gray-300 text-2xl font-light">×</span>
+                    <img src="https://speakingenie.com/lovable-uploads/logo.png" alt="Speaking Genie" class="h-8">
+                </div>
+            </div>
+            <div>
+                <a href="#download" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 text-sm font-bold text-white bg-wuzzuf-blue rounded-lg hover:bg-wuzzuf-dark transition-all shadow-lg shadow-blue-500/20 transform hover:scale-105">
+                    Get Verified Badge
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="relative pt-24 pb-32 overflow-hidden bg-white">
+        <div class="absolute top-0 right-0 w-[40rem] h-[40rem] bg-blue-50 rounded-full mix-blend-multiply filter blur-3xl opacity-60 -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-green-50 rounded-full mix-blend-multiply filter blur-3xl opacity-50 translate-y-1/3 -translate-x-1/3"></div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
+            <div class="animate-fade-in-up">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-wuzzuf-blue font-bold text-xs uppercase tracking-wider mb-6 border border-blue-100">
+                    Official Fluency Partner
+                </div>
+                <h1 class="text-5xl lg:text-7xl font-extrabold text-gray-900 leading-[1.1] mb-6">
+                    Boost Your <br>
+                    <span class="gradient-text">Matching Score.</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-lg leading-relaxed">
+                    Don't just say you speak English. Prove it. Earn the <strong>Verified Speaking Genie Badge</strong> on your Wuzzuf profile and rank higher in employer searches.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                    <a href="#download" class="px-8 py-4 bg-wuzzuf-blue text-white font-bold rounded-xl shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all text-center flex items-center justify-center gap-2">
+                        Start Verification <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="flex items-center gap-2 px-6 py-4 text-sm font-bold text-gray-600 bg-gray-50 rounded-xl border border-gray-100">
+                        <i class="fas fa-check-circle text-wuzzuf-green"></i> 3x Profile Visibility
+                    </div>
+                </div>
+                
+                <p class="text-xs text-gray-400 font-medium">*Employers prioritize verified profiles for premium roles.</p>
+            </div>
+            
+            <div class="relative hidden lg:block animate-float">
+                <!-- Profile Mockup -->
+                <div class="glass-card p-8 rounded-2xl relative max-w-md mx-auto">
+                    <div class="flex items-center gap-4 mb-6 border-b border-gray-100 pb-6">
+                        <div class="w-16 h-16 bg-gray-200 rounded-full border-2 border-white shadow-md relative">
+                            <div class="absolute bottom-0 right-0 w-5 h-5 bg-green-500 border-2 border-white rounded-full"></div>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-gray-900">Ahmed M.</h3>
+                            <p class="text-sm text-gray-500">Senior Sales Specialist</p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-bold text-gray-600">Profile Strength</span>
+                            <span class="text-sm font-bold text-wuzzuf-green">Excellent</span>
+                        </div>
+                        <div class="w-full bg-gray-100 h-2 rounded-full overflow-hidden">
+                            <div class="w-[95%] h-full bg-gradient-to-r from-wuzzuf-blue to-wuzzuf-green rounded-full"></div>
+                        </div>
+                        
+                        <!-- The Badge -->
+                        <div class="mt-6 bg-blue-50 p-4 rounded-xl border border-blue-100 flex items-center gap-4 relative overflow-hidden group hover:border-wuzzuf-blue transition-colors cursor-pointer">
+                            <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-2xl text-genie-primary shadow-sm z-10">
+                                <i class="fas fa-microphone-alt"></i>
+                            </div>
+                            <div class="z-10">
+                                <p class="text-xs font-bold text-wuzzuf-blue uppercase tracking-wide">Verified Badge</p>
+                                <p class="font-bold text-gray-900">C1 Business English</p>
+                            </div>
+                            <div class="absolute right-4 text-wuzzuf-green text-xl z-10"><i class="fas fa-check-circle"></i></div>
+                            <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-50 transition-opacity"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: WHY VERIFY -->
+    <section class="bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="mb-16">
+                <span class="text-wuzzuf-blue font-bold tracking-widest uppercase text-xs">Career Benefits</span>
+                <h2 class="text-4xl font-extrabold text-gray-900 mt-2 mb-4">Why Get Verified?</h2>
+                <p class="text-xl text-gray-500 max-w-2xl mx-auto">Stand out in a crowded market.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                <!-- Benefit 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-3xl text-wuzzuf-blue mb-6 group-hover:bg-wuzzuf-blue group-hover:text-white transition-colors">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-900">Search Priority</h3>
+                    <p class="text-gray-600 leading-relaxed">Profiles with Verified Speaking Badges appear <strong>3x more often</strong> in employer searches for English-required roles.</p>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center text-3xl text-wuzzuf-green mb-6 group-hover:bg-wuzzuf-green group-hover:text-white transition-colors">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-900">Trusted by HR</h3>
+                    <p class="text-gray-600 leading-relaxed">HR managers trust the Genie verification. It validates your spoken fluency before the first interview call.</p>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center text-3xl text-genie-primary mb-6 group-hover:bg-genie-primary group-hover:text-white transition-colors">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-900">Higher Matching Score</h3>
+                    <p class="text-gray-600 leading-relaxed">Directly impact your Wuzzuf Matching Score for multinational jobs, moving you from "Potential" to "Recommended".</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: THE PROCESS -->
+    <section class="bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <span class="text-wuzzuf-green font-bold tracking-widest uppercase text-xs">Simple Steps</span>
+                <h2 class="text-4xl font-extrabold text-gray-900 mt-2 mb-4">How to Get Your Badge</h2>
+            </div>
+
+            <div class="relative">
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-gradient-to-r from-gray-100 via-blue-100 to-gray-100 -z-10 transform -translate-y-1/2"></div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-lg text-center relative hover:scale-105 transition-transform">
+                        <div class="w-14 h-14 bg-wuzzuf-blue text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 shadow-lg border-4 border-white">1</div>
+                        <h3 class="text-xl font-bold mb-2">Connect Account</h3>
+                        <p class="text-sm text-gray-500">Download Speaking Genie and link it using your Wuzzuf ID or the referral code below.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-lg text-center relative hover:scale-105 transition-transform">
+                        <div class="w-14 h-14 bg-wuzzuf-blue text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 shadow-lg border-4 border-white">2</div>
+                        <h3 class="text-xl font-bold mb-2">Practice 10 Hours</h3>
+                        <p class="text-sm text-gray-500">Complete 10 hours of speaking practice. The AI tracks your fluency progress automatically.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-lg text-center relative hover:scale-105 transition-transform">
+                        <div class="w-14 h-14 bg-wuzzuf-green text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 shadow-lg border-4 border-white"><i class="fas fa-award"></i></div>
+                        <h3 class="text-xl font-bold mb-2">Badge Unlocked</h3>
+                        <p class="text-sm text-gray-500">The "Verified Speaker" badge automatically appears on your Wuzzuf profile.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: DOWNLOAD / CTA -->
+    <section id="download" class="bg-wuzzuf-dark text-white relative overflow-hidden text-center py-32">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+        
+        <div class="max-w-4xl mx-auto relative z-10">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-8 tracking-tight">Ready to Boost Your Profile?</h2>
+            <p class="text-xl text-blue-200 mb-12 max-w-2xl mx-auto">
+                Download Speaking Genie and start earning your <strong>Wuzzuf Verified Badge</strong> today.
+            </p>
+            
+            <div class="bg-white/10 backdrop-blur-md p-10 rounded-3xl border border-white/20 inline-block w-full max-w-3xl shadow-2xl">
+                <div class="flex flex-col md:flex-row gap-6 items-center justify-center mb-10">
+                    <!-- App Store -->
+                    <a href="#" class="flex items-center gap-4 bg-white text-gray-900 px-8 py-4 rounded-xl hover:bg-gray-100 transition-all w-full md:w-auto justify-center shadow-lg transform hover:-translate-y-1">
+                        <i class="fab fa-apple text-3xl"></i>
+                        <div class="text-left">
+                            <p class="text-[10px] uppercase font-bold text-gray-500 tracking-wider">Download on the</p>
+                            <p class="text-xl font-bold leading-none">App Store</p>
+                        </div>
+                    </a>
+                    
+                    <!-- Play Store -->
+                    <a href="#" class="flex items-center gap-4 bg-white text-gray-900 px-8 py-4 rounded-xl hover:bg-gray-100 transition-all w-full md:w-auto justify-center shadow-lg transform hover:-translate-y-1">
+                        <i class="fab fa-google-play text-3xl"></i>
+                        <div class="text-left">
+                            <p class="text-[10px] uppercase font-bold text-gray-500 tracking-wider">Get it on</p>
+                            <p class="text-xl font-bold leading-none">Google Play</p>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="pt-8 border-t border-white/10">
+                    <p class="text-sm font-mono text-blue-300 mb-2 uppercase tracking-widest text-xs">To Link Your Account Use Code:</p>
+                    <div class="inline-flex items-center gap-3 bg-black/30 px-6 py-3 rounded-lg border border-blue-400/30">
+                        <span class="text-gray-400 text-sm">Code:</span>
+                        <span class="text-white font-bold text-lg tracking-wider">WUZZUF-BOOST</span>
+                        <i class="fas fa-copy text-wuzzuf-green cursor-pointer hover:text-white ml-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2">
+                <span class="text-sm">Powered by</span>
+                <img src="https://speakingenie.com/lovable-uploads/logo.png" alt="Speaking Genie" class="h-5 opacity-70 grayscale hover:grayscale-0 transition-all">
+            </div>
+            <div class="text-xs text-center md:text-right">
+                <p>&copy; 2026 Wuzzuf x Speaking Genie Partnership.</p>
+                <p class="mt-1 opacity-50">Wuzzuf is a registered trademark of BasharSoft.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
